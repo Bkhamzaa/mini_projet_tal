@@ -1,0 +1,7 @@
+spacy
+nltk
+regex
+pandas
+tqdm
+joblib
+streamlit
